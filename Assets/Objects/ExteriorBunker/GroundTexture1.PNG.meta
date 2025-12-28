@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: 67c2b28d67c51f74e92a515279e86888
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 377276410270867743
+    second: Capa de pintura 3_0
+  - first:
+      213: 2859518919044021325
+    second: Capa de pintura 3_1
+  - first:
+      213: 6506156695906869173
+    second: Capa de pintura 3_2
+  - first:
+      213: 6715620185012409638
+    second: Capa de pintura 3_3
+  - first:
+      213: 7703668379623176103
+    second: Capa de pintura 3_4
+  - first:
+      213: 1749276537737154038
+    second: Capa de pintura 3_5
+  - first:
+      213: 8603779469426752146
+    second: Capa de pintura 3_6
+  - first:
+      213: 1201633810302155454
+    second: Capa de pintura 3_7
+  - first:
+      213: 5863294343325963948
+    second: Capa de pintura 3_8
+  - first:
+      213: 4437036729314160474
+    second: Capa de pintura 3_9
+  - first:
+      213: -6854288814018374735
+    second: Capa de pintura 3_10
+  - first:
+      213: 720431921803456808
+    second: Capa de pintura 3_11
+  - first:
+      213: 706128249920613580
+    second: Capa de pintura 3_12
+  - first:
+      213: 3088903630559709177
+    second: Capa de pintura 3_13
+  - first:
+      213: 3263508437157685575
+    second: Capa de pintura 3_14
+  - first:
+      213: 5683045368470322851
+    second: Capa de pintura 3_15
+  - first:
+      213: -3528674931117721244
+    second: Capa de pintura 3_16
+  - first:
+      213: 1309830052921426602
+    second: Capa de pintura 3_17
+  - first:
+      213: -4890243988064085263
+    second: Capa de pintura 3_18
+  - first:
+      213: 1565320264452728813
+    second: Capa de pintura 3_19
+  - first:
+      213: -4072030512903468370
+    second: Capa de pintura 3_20
+  - first:
+      213: 3147479088656978006
+    second: Capa de pintura 3_21
+  - first:
+      213: 7423820631474355348
+    second: Capa de pintura 3_22
+  - first:
+      213: 5658442469822307950
+    second: Capa de pintura 3_23
+  - first:
+      213: 4323240878419144351
+    second: Capa de pintura 3_24
+  - first:
+      213: -137512315819486455
+    second: Capa de pintura 3_25
+  - first:
+      213: 2503901851461233392
+    second: Capa de pintura 3_26
+  - first:
+      213: -3398217712352108020
+    second: Capa de pintura 3_27
+  - first:
+      213: -490049682738174674
+    second: Capa de pintura 3_28
+  - first:
+      213: -7802524642463127120
+    second: Capa de pintura 3_29
+  - first:
+      213: 7949531174563482452
+    second: Capa de pintura 3_30
+  - first:
+      213: -7936733412678008621
+    second: Capa de pintura 3_31
+  - first:
+      213: -1667175699916376569
+    second: Capa de pintura 3_32
+  - first:
+      213: 1623817656591610970
+    second: Capa de pintura 3_33
+  - first:
+      213: -1337833582672267783
+    second: Capa de pintura 3_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Capa de pintura 3_0
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 725
+        width: 94
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11645075ea5c3500800000000000000
+      internalID: 377276410270867743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_1
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 781
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cb0267e4d0fa720800000000000000
+      internalID: 2859518919044021325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_2
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 719
+        width: 64
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfde883b038a4a50800000000000000
+      internalID: 6506156695906869173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_3
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 712
+        width: 127
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6259b163afca23d50800000000000000
+      internalID: 6715620185012409638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_4
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 682
+        width: 116
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a739d2539de8ea60800000000000000
+      internalID: 7703668379623176103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_5
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 741
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd8fb53ebda64810800000000000000
+      internalID: 1749276537737154038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_6
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 460
+        width: 288
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29afaf8b7d3c66770800000000000000
+      internalID: 8603779469426752146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_7
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 673
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebab82d759f0da010800000000000000
+      internalID: 1201633810302155454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_8
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 719
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca65083e32b9e5150800000000000000
+      internalID: 5863294343325963948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_9
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 641
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5fa12a9565839d30800000000000000
+      internalID: 4437036729314160474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_10
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 620
+        width: 77
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b35084a3aca0e0a0800000000000000
+      internalID: -6854288814018374735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_11
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 666
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82172ff040d7ff900800000000000000
+      internalID: 720431921803456808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_12
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 675
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccce26ee6ebacc900800000000000000
+      internalID: 706128249920613580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_13
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 643
+        width: 59
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f70dec7c7dfdda20800000000000000
+      internalID: 3088903630559709177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_14
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 664
+        width: 53
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749264ef1af4a4d20800000000000000
+      internalID: 3263508437157685575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_15
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 619
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae3a1e07ab3ede40800000000000000
+      internalID: 5683045368470322851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_16
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 597
+        width: 67
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469f6ea88d0a70fc0800000000000000
+      internalID: -3528674931117721244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_17
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 649
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2438c4e737d2210800000000000000
+      internalID: 1309830052921426602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_18
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 567
+        width: 33
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa5372a00d522cb0800000000000000
+      internalID: -4890243988064085263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_19
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 582
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7ec62bc7229b510800000000000000
+      internalID: 1565320264452728813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_20
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 581
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa46d3b2dd3d77c0800000000000000
+      internalID: -4072030512903468370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_21
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 534
+        width: 63
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6509e591e871eab20800000000000000
+      internalID: 3147479088656978006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_22
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 595
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49cbe3ff785b60760800000000000000
+      internalID: 7423820631474355348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_23
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 581
+        width: 31
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e1eb35273d68e40800000000000000
+      internalID: 5658442469822307950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_24
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 584
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eee946cac3ffb30800000000000000
+      internalID: 4323240878419144351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_25
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 548
+        width: 86
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903965ff645771ef0800000000000000
+      internalID: -137512315819486455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_26
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 475
+        width: 143
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa2ac8b775afb220800000000000000
+      internalID: 2503901851461233392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_27
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 572
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02efc1cefa17d0d0800000000000000
+      internalID: -3398217712352108020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_28
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 568
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e252912f86ef239f0800000000000000
+      internalID: -490049682738174674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_29
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 430
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9e0ce5d2dd7b390800000000000000
+      internalID: -7802524642463127120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_30
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 520
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b00ce1c78625e60800000000000000
+      internalID: 7949531174563482452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_31
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 436
+        width: 120
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d08a54030f0bd190800000000000000
+      internalID: -7936733412678008621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_32
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 447
+        width: 85
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7063254b8800dd8e0800000000000000
+      internalID: -1667175699916376569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_33
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 473
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5476292e85f88610800000000000000
+      internalID: 1623817656591610970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Capa de pintura 3_34
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 415
+        width: 123
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f53b38d17f0f6de0800000000000000
+      internalID: -1337833582672267783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Capa de pintura 3_0: 377276410270867743
+      Capa de pintura 3_1: 2859518919044021325
+      Capa de pintura 3_10: -6854288814018374735
+      Capa de pintura 3_11: 720431921803456808
+      Capa de pintura 3_12: 706128249920613580
+      Capa de pintura 3_13: 3088903630559709177
+      Capa de pintura 3_14: 3263508437157685575
+      Capa de pintura 3_15: 5683045368470322851
+      Capa de pintura 3_16: -3528674931117721244
+      Capa de pintura 3_17: 1309830052921426602
+      Capa de pintura 3_18: -4890243988064085263
+      Capa de pintura 3_19: 1565320264452728813
+      Capa de pintura 3_2: 6506156695906869173
+      Capa de pintura 3_20: -4072030512903468370
+      Capa de pintura 3_21: 3147479088656978006
+      Capa de pintura 3_22: 7423820631474355348
+      Capa de pintura 3_23: 5658442469822307950
+      Capa de pintura 3_24: 4323240878419144351
+      Capa de pintura 3_25: -137512315819486455
+      Capa de pintura 3_26: 2503901851461233392
+      Capa de pintura 3_27: -3398217712352108020
+      Capa de pintura 3_28: -490049682738174674
+      Capa de pintura 3_29: -7802524642463127120
+      Capa de pintura 3_3: 6715620185012409638
+      Capa de pintura 3_30: 7949531174563482452
+      Capa de pintura 3_31: -7936733412678008621
+      Capa de pintura 3_32: -1667175699916376569
+      Capa de pintura 3_33: 1623817656591610970
+      Capa de pintura 3_34: -1337833582672267783
+      Capa de pintura 3_4: 7703668379623176103
+      Capa de pintura 3_5: 1749276537737154038
+      Capa de pintura 3_6: 8603779469426752146
+      Capa de pintura 3_7: 1201633810302155454
+      Capa de pintura 3_8: 5863294343325963948
+      Capa de pintura 3_9: 4437036729314160474
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
